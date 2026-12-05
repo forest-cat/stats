@@ -133,7 +133,7 @@ div.ellipsis {
 <div>
 <span class="progress">
 <span style="
-  background-color: #6e4a7e; 
+  background-color: #8847B9; 
   width: 19.770%;
 " class="progress-item"></span><span style="
   background-color: #7e7eff; 
@@ -184,7 +184,7 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #6e4a7e;" 
+      style="fill: #8847B9;" 
       viewBox="0 0 16 16" 
       version="1.1" 
       width="16" 
